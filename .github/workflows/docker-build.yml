@@ -23,4 +23,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: your-dockerhub-username/cloudnest-web:latest
+          tags: luukman/cloudnest-web:latest
